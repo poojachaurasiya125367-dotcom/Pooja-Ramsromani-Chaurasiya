@@ -1,4 +1,7 @@
 # Data Analysis Project
+## Dashboard Preview
+
+![Sales Dashboard](Screenshot%202026-07-03%20002202.png)
 
 ## 📊 Overview
 
